@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "740287457912",
+    "project_id": "myproject-61573",
+    "storage_bucket": "myproject-61573.firebasestorage.app",
+    "firebase_url": "https://myproject-61573-default-rtdb.asia-southeast1.firebasedatabase.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:740287457912:android:0a00a2bc09a3bcf2621b8d",
+        "android_client_info": {
+          "package_name": "com.myproject"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB_rvfNN5M_WIVKq4aYYlDvH16WVmFHIkk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
